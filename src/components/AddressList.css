@@ -1,0 +1,12 @@
+.address-list {
+  list-style: none;
+  padding: 0;
+}
+
+.address-list li {
+  padding: 8px;
+  margin: 5px 0;
+  background: #fdfdfd;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}

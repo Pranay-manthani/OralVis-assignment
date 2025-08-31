@@ -1,0 +1,25 @@
+.customer-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.customer-form input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.customer-form button {
+  background: #28a745;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.customer-form button:hover {
+  background: #218838;
+}

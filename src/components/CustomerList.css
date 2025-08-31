@@ -1,0 +1,11 @@
+.customer-list {
+  list-style: none;
+  padding: 0;
+}
+
+.customer-list li {
+  padding: 8px;
+  margin: 5px 0;
+  background: #f1f1f1;
+  border-radius: 6px;
+}
